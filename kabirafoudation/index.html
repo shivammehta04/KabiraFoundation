@@ -1,0 +1,1325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kabira Foundation</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&display=swap" rel="stylesheet">
+
+<script>
+tailwind.config = {
+    theme: {
+        extend: {
+            colors: {
+                primary: '#F5821F',
+                dark: '#111111',
+            }
+        }
+    }
+}
+</script>
+
+<style>
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family: 'Inter', sans-serif;
+}
+
+.hero-bg{
+    background:
+    linear-gradient(rgba(0,0,0,.75), rgba(0,0,0,.75)),
+    url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c');
+    background-size:cover;
+    background-position:center;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+}
+
+.fade{
+    transition:0.4s ease;
+}
+
+/* Gallery auto-scroll (right-to-left) */
+@keyframes scroll-rtl {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+.animate-scroll{
+    animation: scroll-rtl 28s linear infinite;
+}
+
+.animate-scroll:hover{
+    animation-play-state: paused;
+}
+
+.honours-title{
+    font-family: "Cinzel", serif;
+    letter-spacing: 0.03em;
+}
+
+.honours-gradient{
+    background: linear-gradient(90deg, #111111 0%, #F5821F 45%, #111111 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.project-title{
+    font-family: "Cinzel", serif;
+    letter-spacing: 0.02em;
+    color: #F5821F; /* fallback */
+}
+
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+    .project-title{
+        background: linear-gradient(90deg, #F5821F 0%, #111111 58%, #F5821F 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+}
+</style>
+
+</head>
+
+<body class="bg-white text-gray-800">
+
+<!-- NAVBAR -->
+<nav class="fixed top-0 left-0 w-full bg-black/90 backdrop-blur-md z-50 shadow-lg">
+
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+        <div class="flex items-center gap-4">
+
+            <img src="logo.jpeg"
+                 alt="Kabira Foundation Logo"
+                 class="w-14 h-14 rounded-full border-2 border-primary object-cover">
+
+            <div>
+                <h1 class="text-white text-2xl md:text-3xl font-extrabold tracking-wide leading-tight">
+                    Kabira Foundation
+                </h1>
+
+                <div class="flex items-center justify-between gap-3 text-primary text-sm">
+                    <span>
+                        Since 2019
+                    </span>
+
+                    <span class="text-primary/90 font-semibold">
+                        Regd. 8644
+                    </span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="hidden md:flex gap-8 text-white font-medium">
+
+            <a href="#home" class="hover:text-primary fade">
+                Home
+            </a>
+
+            <a href="#impact" class="hover:text-primary fade">
+                Impact
+            </a>
+
+            <a href="#projects" class="hover:text-primary fade">
+                Projects
+            </a>
+
+            <a href="#internship" class="hover:text-primary fade">
+                Internship Certificates
+            </a>
+
+            <a href="#president" class="hover:text-primary fade">
+                President
+            </a>
+
+            <a href="#about" class="hover:text-primary fade">
+                About
+            </a>
+
+            <a href="#contact" class="hover:text-primary fade">
+                Contact
+            </a>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<!-- HERO SECTION -->
+<section id="home" class="hero-bg min-h-screen flex items-center">
+
+    <div class="max-w-7xl mx-auto px-6 pt-20">
+
+        <div class="max-w-3xl">
+
+            <h1 class="text-5xl md:text-7xl font-extrabold text-white mt-6 leading-tight">
+
+                Let’s work together to build a
+                <span class="text-primary">
+                    Better Society
+                </span>
+
+                and bring meaningful change to people’s lives.
+            </h1>
+
+            <p class="text-gray-300 text-xl mt-8 leading-relaxed">
+
+                Kabira Foundation works towards uplifting underprivileged
+                communities through education, women empowerment,
+                humanitarian aid, and social welfare initiatives.
+                Our mission is to ensure that every individual gets
+                an opportunity to live with dignity and hope.
+
+            </p>
+
+            <div class="mt-10 flex flex-wrap gap-4">
+
+                <a href="#projects"
+                   class="bg-primary text-black px-8 py-4 rounded-xl font-bold hover:scale-105 transition">
+
+                    Explore Projects
+
+                </a>
+
+                <a href="#contact"
+                   class="border border-white text-white px-8 py-4 rounded-xl hover:bg-white hover:text-black transition">
+
+                    Volunteer With Us
+
+                </a>
+
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- IMPACT -->
+<section id="impact" class="py-24 bg-orange-50">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <div class="text-center">
+
+            <h2 class="honours-title honours-gradient text-4xl md:text-5xl font-extrabold">
+                Our Impact
+            </h2>
+
+            <p class="mt-4 text-gray-600">
+                Every contribution transforms lives.
+            </p>
+
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8 mt-16">
+
+            <div class="bg-white rounded-3xl shadow-xl p-10 text-center">
+
+                <h3 class="text-6xl font-bold text-primary js-counter" data-target="200" data-suffix="+">
+                    200+
+                </h3>
+
+                <p class="mt-4 text-xl font-semibold">
+                    Students Given Scholarships
+                </p>
+
+            </div>
+
+            <div class="bg-black text-white rounded-3xl shadow-xl p-10 text-center">
+
+                <h3 class="text-6xl font-bold text-primary js-counter" data-target="31" data-suffix="+">
+                    31+
+                </h3>
+
+                <p class="mt-4 text-xl font-semibold">
+                    Needy Daughters' Marriages Supported
+                </p>
+
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-xl p-10 text-center">
+
+                <h3 class="text-6xl font-bold text-primary js-counter" data-target="3100" data-suffix="+">
+                    3100+
+                </h3>
+
+                <p class="mt-4 text-xl font-semibold">
+                    Ration Kits Delivered
+                </p>
+
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-xl p-10 text-center">
+
+                <h3 class="text-6xl font-bold text-primary js-counter" data-target="1000" data-suffix="+">
+                    1000+
+                </h3>
+
+                <p class="mt-4 text-xl font-semibold">
+                    New set of Books, Bags & Uniforms Distributed
+                </p>
+
+            </div>
+
+            <div class="bg-black text-white rounded-3xl shadow-xl p-10 text-center">
+
+                <h3 class="text-6xl font-bold text-primary js-counter" data-target="1200" data-suffix="+">
+                    1200+
+                </h3>
+
+                <p class="mt-4 text-xl font-semibold">
+                    Medicines to patients in need 
+                </p>
+
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-xl p-10 text-center">
+
+                <h3 class="text-6xl font-bold text-primary js-counter" data-target="5000" data-suffix="+">
+                    5000+
+                </h3>
+
+                <p class="mt-4 text-xl font-semibold">
+                    Footwear distributed to needy ones
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS -->
+<section id="projects" class="py-24 bg-white">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <div class="text-center">
+
+            <h2 class="honours-title honours-gradient text-4xl md:text-5xl font-extrabold">
+                Our Projects
+            </h2>
+
+            <p class="mt-4 text-gray-600">
+                Creating meaningful change through dedicated initiatives.
+            </p>
+
+        </div>
+
+        <div class="mt-12">
+            <div class="relative rounded-3xl overflow-hidden shadow-2xl bg-black flex justify-center">
+                <img
+                    id="projects-slideshow-image"
+                    class="w-auto max-w-full h-auto max-h-[70vh] object-contain transition-opacity duration-700 opacity-0"
+                    alt="Project photo slideshow"
+                >
+                <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-black/10 to-transparent pointer-events-none"></div>
+            </div>
+        </div>
+
+        <script>
+            (function(){
+                const imgs = [
+                    'images/WhatsApp Image 2026-06-13 at 12.49.21 PM.jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.49.22 PM (1).jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.49.22 PM (2).jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.49.22 PM.jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.49.23 PM.jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.49.24 PM.jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.49.25 PM (1).jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.49.25 PM (2).jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.49.25 PM.jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.49.30 PM (1).jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.49.30 PM.jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.49.32 PM.jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.49.38 PM (1).jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.49.38 PM (2).jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.49.39 PM.jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.49.40 PM.jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.49.44 PM.jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.49.50 PM.jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.49.51 PM (2).jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.49.51 PM.jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.49.58 PM (1).jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.50.03 PM.jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.50.04 PM (1).jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.50.04 PM (2).jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.50.04 PM.jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.50.05 PM (1).jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.50.05 PM (2).jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.50.05 PM (3).jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.50.05 PM.jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.50.06 PM (1).jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.50.06 PM (2).jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.50.06 PM.jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.50.07 PM (1).jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.50.07 PM.jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.50.08 PM (1).jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.50.08 PM (2).jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.50.08 PM.jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.50.09 PM (1).jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.50.09 PM (2).jpeg',
+                    'images/WhatsApp Image 2026-06-13 at 12.50.09 PM.jpeg'
+                ];
+
+                const imgEl = document.getElementById('projects-slideshow-image');
+                if (!imgEl || imgs.length === 0) return;
+
+                let i = 0;
+
+                function setOpacity(isVisible){
+                    imgEl.classList.toggle('opacity-0', !isVisible);
+                    imgEl.classList.toggle('opacity-100', isVisible);
+                }
+
+                function show(idx){
+                    setOpacity(false);
+
+                    window.setTimeout(function(){
+                        const src = encodeURI(imgs[idx]);
+                        imgEl.src = src;
+                        imgEl.alt = imgs[idx].split('/').pop() || 'Project photo';
+
+                        if (imgEl.complete) {
+                            setOpacity(true);
+                        } else {
+                            imgEl.onload = function(){ setOpacity(true); };
+                        }
+                    }, 250);
+                }
+
+                show(i);
+
+                window.setInterval(function(){
+                    i = (i + 1) % imgs.length;
+                    show(i);
+                }, 2500);
+            })();
+        </script>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
+
+            <div class="project-card bg-white shadow-xl rounded-3xl p-8 transition flex flex-col relative overflow-hidden ring-2 ring-primary/60">
+
+                <div class="absolute -top-24 -right-24 h-44 w-44 rounded-full bg-primary/25 blur-3xl"></div>
+                <div class="absolute -bottom-24 -left-24 h-44 w-44 rounded-full bg-black/10 blur-3xl"></div>
+
+                <div class="relative">
+                    <div class="flex items-center justify-between gap-3">
+                        <span class="inline-flex items-center gap-2 rounded-full bg-primary/15 px-3 py-1 text-sm font-extrabold text-black">
+                            <span class="h-2 w-2 rounded-full bg-primary animate-pulse"></span>
+                            High demand
+                        </span>
+                        <span class="text-xs font-bold text-black/60 uppercase tracking-[0.18em]">
+                            Limited-time
+                        </span>
+                    </div>
+
+                    <h3 class="mt-5 project-title text-2xl md:text-3xl font-extrabold leading-tight">
+                        Project Umeed
+                    </h3>
+
+                    <p class="mt-4 text-gray-600">
+                        Providing educational support and scholarships
+                        to deserving students to help them achieve
+                        their dreams.
+                    </p>
+
+                    <div class="mt-5 rounded-2xl border border-black/10 bg-orange-50/70 px-4 py-3 text-left">
+                        <p class="text-sm font-extrabold text-black">
+                            Applications: 13 June 2026 – 1 August 2026
+                        </p>
+                        <p class="mt-1 text-xs text-gray-700">
+                            Slots are filling fast — apply early.
+                        </p>
+                    </div>
+
+                    <a
+                        class="mt-6 inline-flex w-full items-center justify-center rounded-xl bg-primary px-5 py-3 font-extrabold text-black shadow-lg shadow-primary/30 hover:scale-[1.02] transition"
+                        href="https://forms.gle/W7y1oYd2heCKtURD6"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Apply Now
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="project-card bg-white shadow-xl rounded-3xl p-8 transition flex flex-col relative overflow-hidden ring-2 ring-primary/60">
+
+                <div class="absolute -top-24 -right-24 h-44 w-44 rounded-full bg-primary/25 blur-3xl"></div>
+                <div class="absolute -bottom-24 -left-24 h-44 w-44 rounded-full bg-black/10 blur-3xl"></div>
+
+                <div class="relative">
+                    <div class="flex items-center justify-between gap-3">
+                        <span class="inline-flex items-center gap-2 rounded-full bg-primary/15 px-3 py-1 text-sm font-extrabold text-black">
+                            <span class="h-2 w-2 rounded-full bg-primary animate-pulse"></span>
+                            High demand
+                        </span>
+                        <span class="text-xs font-bold text-black/60 uppercase tracking-[0.18em]">
+                            Limited-time
+                        </span>
+                    </div>
+
+                    <h3 class="mt-5 project-title text-2xl md:text-3xl font-extrabold leading-tight">
+                        Project Kabiliyat
+                    </h3>
+
+                    <p class="mt-4 text-gray-600">
+                        Providing scholarship support to students with distinguished achievements
+                        in different fields, including sports and education.
+                    </p>
+
+                    <div class="mt-5 rounded-2xl border border-black/10 bg-orange-50/70 px-4 py-3 text-left">
+                        <p class="text-sm font-extrabold text-black">
+                            Applications: 13 June 2026 – 1 August 2026
+                        </p>
+                        <p class="mt-1 text-xs text-gray-700">
+                            Limited slots — apply as soon as possible.
+                        </p>
+                    </div>
+
+                    <a
+                        class="mt-6 inline-flex w-full items-center justify-center rounded-xl bg-primary px-5 py-3 font-extrabold text-black shadow-lg shadow-primary/30 hover:scale-[1.02] transition"
+                        href="https://forms.gle/9UpNvLXB2L7ekdoY7"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Apply Now
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="project-card bg-white shadow-xl rounded-3xl p-8 transition flex flex-col">
+
+                <h3 class="project-title text-2xl font-extrabold leading-tight">
+                    Project Kanyadaan
+                </h3>
+
+                <p class="mt-4 text-gray-600">
+                    Assisting financially challenged families in organizing respectful marriages for their daughters.
+                </p>
+
+                <a
+                    class="mt-6 inline-flex w-fit items-center justify-center rounded-xl bg-primary px-5 py-3 font-bold text-black hover:scale-105 transition"
+                    href="https://forms.gle/pzqnAjgZB2C2LV1XA"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Apply Now
+                </a>
+
+            </div>
+
+            <div class="project-card bg-white shadow-xl rounded-3xl p-8 transition flex flex-col">
+
+                <h3 class="project-title text-2xl font-extrabold leading-tight">
+                    Project Dana Pani
+                </h3>
+
+                <p class="mt-4 text-gray-600">
+                    Distribution of ration kits and food support
+                    to families facing hardships.
+                </p>
+
+                <a
+                    class="mt-6 inline-flex w-fit items-center justify-center rounded-xl bg-primary px-5 py-3 font-bold text-black hover:scale-105 transition"
+                    href="https://forms.gle/MA5T9q5hE4DYk1ts5"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Apply Now
+                </a>
+
+            </div>
+
+            <div class="project-card bg-white shadow-xl rounded-3xl p-8 transition flex flex-col">
+
+                <h3 class="project-title text-2xl font-extrabold leading-tight">
+                    Project Jindagiyan
+                </h3>
+
+                <p class="mt-4 text-gray-600">
+                    Providing medicines for eye, kidney, heart, and diabetes-related conditions to underserved communities.
+
+                </p>
+
+                <a
+                    class="mt-6 inline-flex w-fit items-center justify-center rounded-xl bg-primary px-5 py-3 font-bold text-black hover:scale-105 transition"
+                    href="https://forms.gle/LrAtfdeCX8EBUuRF6"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Apply Now
+                </a>
+
+            </div>
+
+            <div class="project-card bg-white shadow-xl rounded-3xl p-8 transition flex flex-col">
+
+                <h3 class="project-title text-2xl font-extrabold leading-tight">
+                    Project Vidya ka Langar
+                </h3>
+
+                <p class="mt-4 text-gray-600">
+                    Skill development and support initiatives
+                    aimed at making women financially independent.
+                </p>
+
+            </div>
+
+            <div class="project-card bg-white shadow-xl rounded-3xl p-8 transition flex flex-col">
+
+                <h3 class="project-title text-2xl font-extrabold leading-tight">
+                    Winter Project
+                </h3>
+
+                <p class="mt-4 text-gray-600">
+                    Serving needy ones with blankets, gloves, shoes and socks
+                    for cold winters.
+                </p>
+
+            </div>
+
+            <div class="project-card bg-white shadow-xl rounded-3xl p-8 transition flex flex-col">
+
+                <h3 class="project-title text-2xl font-extrabold leading-tight">
+                    Project Footwear
+                </h3>
+
+                <p class="mt-4 text-gray-600">
+                    Distributing slippers to needy people who do not have proper footwear to wear.
+                </p>
+
+            </div>
+
+            <div class="project-card bg-white shadow-xl rounded-3xl p-8 transition flex flex-col">
+
+                <h3 class="project-title text-2xl font-extrabold leading-tight">
+                    Health &amp; Hygiene
+                </h3>
+
+                <p class="mt-4 text-gray-600">
+                    Distributing sanitary pads, toothbrushes, and toothpaste to those in need.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SOCIAL HONOURS & ACHIEVEMENTS -->
+<section class="py-24 bg-gradient-to-b from-white via-orange-50 to-white">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <div class="text-center">
+            <p class="text-xs md:text-sm uppercase tracking-[0.35em] text-black/60">
+                Success Stories
+            </p>
+
+            <h2 class="mt-4 honours-title honours-gradient text-4xl md:text-6xl font-extrabold">
+                Social Honours &amp; Achievements
+            </h2>
+
+            <div class="mt-6 flex items-center justify-center gap-3">
+                <span class="h-1 w-24 rounded-full bg-black/80"></span>
+                <span class="h-1 w-14 rounded-full bg-primary"></span>
+            </div>
+        </div>
+
+        <div class="mt-14">
+            <div id="success-slideshow" class="relative rounded-3xl overflow-hidden shadow-2xl bg-black border border-black/10">
+                <img
+                    id="success-slideshow-image"
+                    class="w-full h-auto max-h-[75vh] object-contain transition-opacity duration-700 opacity-0"
+                    alt="Social honours and achievements slideshow"
+                >
+
+                <div class="absolute inset-x-0 bottom-0 p-5 bg-gradient-to-t from-black/70 via-black/20 to-transparent">
+                    <div class="flex items-end justify-end gap-4 text-white">
+                        <div class="text-sm md:text-base font-bold tabular-nums">
+                            <span id="success-slideshow-count">0/0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script>
+            (function(){
+                const imgs = [
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.23 PM.jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.24 PM (1).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.24 PM (2).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.24 PM.jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.25 PM.jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.27 PM (1).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.27 PM.jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.28 PM (1).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.28 PM.jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.40 PM (1).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.40 PM.jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.41 PM (1).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.41 PM (2).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.41 PM (3).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.41 PM.jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.42 PM (1).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.42 PM (2).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.42 PM.jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.43 PM (1).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.43 PM (2).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.43 PM.jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.44 PM (1).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.44 PM (2).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.44 PM.jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.45 PM (1).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.45 PM (2).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.45 PM.jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.46 PM (1).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.46 PM (2).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.46 PM.jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.47 PM (1).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.47 PM (2).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.47 PM.jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.48 PM (1).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.48 PM (2).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.48 PM.jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.49 PM (1).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.49 PM (2).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.49 PM.jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.50 PM (1).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.50 PM (2).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.50 PM.jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.51 PM (1).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.51 PM (2).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.51 PM.jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.52 PM (1).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.52 PM (2).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.52 PM.jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.53 PM (1).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.53 PM (2).jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.53 PM.jpeg',
+                    'success_stories/WhatsApp Image 2026-06-13 at 4.28.54 PM.jpeg'
+                ];
+
+                const wrap = document.getElementById('success-slideshow');
+                const imgEl = document.getElementById('success-slideshow-image');
+                const countEl = document.getElementById('success-slideshow-count');
+
+                if (!wrap || !imgEl || imgs.length === 0) return;
+
+                const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+                let i = 0;
+                let timer = null;
+                const autoplayMs = 2600;
+
+                function setOpacity(isVisible){
+                    imgEl.classList.toggle('opacity-0', !isVisible);
+                    imgEl.classList.toggle('opacity-100', isVisible);
+                }
+
+                function setMeta(){
+                    if (countEl) countEl.textContent = (i + 1) + '/' + imgs.length;
+                }
+
+                function show(idx){
+                    i = (idx + imgs.length) % imgs.length;
+                    setOpacity(false);
+
+                    window.setTimeout(function(){
+                        imgEl.src = encodeURI(imgs[i]);
+                        imgEl.alt = 'Success story photo';
+                        setMeta();
+
+                        if (imgEl.complete) {
+                            setOpacity(true);
+                        } else {
+                            imgEl.onload = function(){ setOpacity(true); };
+                        }
+                    }, 220);
+                }
+
+                function next(){ show(i + 1); }
+
+                function start(){
+                    if (prefersReducedMotion) return;
+                    stop();
+                    timer = window.setInterval(next, autoplayMs);
+                }
+
+                function stop(){
+                    if (timer) window.clearInterval(timer);
+                    timer = null;
+                }
+
+                wrap.addEventListener('mouseenter', stop);
+                wrap.addEventListener('mouseleave', start);
+
+                show(0);
+                start();
+            })();
+        </script>
+
+    </div>
+
+</section>
+
+
+<!-- INTERNSHIP CERTIFICATES -->
+<section id="internship" class="py-24 bg-white">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <div class="text-center">
+
+            <h2 class="honours-title honours-gradient text-4xl md:text-5xl font-extrabold">
+                Social Internship Certificates
+            </h2>
+
+            <p class="mt-4 text-gray-600">
+                We also provide social internship certificates.
+            </p>
+
+        </div>
+
+        <div class="mt-16 grid gap-8 md:grid-cols-2 md:items-start">
+            <div class="w-full rounded-3xl overflow-hidden shadow-2xl border border-black/10 bg-white">
+                <img
+                    src="images/internship-poster.jpeg"
+                    onerror="this.onerror=null;this.src='logo.jpeg';"
+                    alt="Kabira Foundation social internship certificate poster"
+                    class="w-full h-auto object-contain bg-white"
+                >
+            </div>
+
+            <div class="w-full rounded-3xl overflow-hidden shadow-2xl border border-black/10 bg-white">
+                <img
+                    src="cert/social_intern_certificate.jpeg"
+                    onerror="this.onerror=null;this.src='logo.jpeg';"
+                    alt="Sample social internship certificate"
+                    class="w-full h-auto object-contain bg-white"
+                >
+            </div>
+        </div>
+
+        <div class="mt-6 flex flex-wrap justify-center gap-3">
+            <a
+                href="images/internship-poster.jpeg"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center rounded-xl bg-black px-6 py-3 font-bold text-white hover:scale-105 transition"
+            >
+                Open Poster
+            </a>
+
+            <a
+                href="cert/social_intern_certificate.jpeg"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center rounded-xl bg-white px-6 py-3 font-bold text-black border border-black/15 hover:bg-gray-50 hover:scale-105 transition"
+            >
+                Open Sample Certificate
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PRESIDENT -->
+<section id="president" class="py-24 bg-orange-50">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <div class="text-center">
+
+            <h2 class="honours-title honours-gradient text-4xl md:text-5xl font-extrabold">
+                President
+            </h2>
+
+            <p class="mt-4 text-gray-600">
+                Kabira Foundation
+            </p>
+
+        </div>
+
+        <div class="mt-16 flex justify-center">
+
+            <div class="bg-white rounded-3xl shadow-xl p-10 text-center w-full max-w-lg">
+
+                <div class="relative w-60 h-60 md:w-72 md:h-72 rounded-full mx-auto border-4 border-primary shadow-xl overflow-hidden">
+                    <!-- Blurred fill background (prevents white empty space) -->
+                    <img
+                        src="images/president.jpeg"
+                        onerror="this.onerror=null;this.src='logo.jpeg';"
+                        alt=""
+                        aria-hidden="true"
+                        class="absolute inset-0 w-full h-full object-cover blur-md scale-110"
+                    >
+
+                    <!-- Foreground image (full photo visible) -->
+                    <img
+                        src="images/president.jpeg"
+                        onerror="this.onerror=null;this.src='logo.jpeg';"
+                        alt="President of Kabira Foundation"
+                        class="absolute inset-0 w-full h-full object-contain p-2"
+                    >
+                </div>
+
+                <h3 class="mt-8 text-3xl font-extrabold text-black">
+                    Gori Mehta
+                </h3>
+
+                <p class="mt-2 text-primary font-semibold text-lg">
+                    President, Kabira Foundation
+                </p>
+
+                <div class="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3">
+                    <a
+                        href="tel:+919781925605"
+                        class="inline-flex items-center justify-center gap-2 rounded-xl bg-black px-5 py-3 font-bold text-white hover:scale-105 transition"
+                    >
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M6.6 10.8c1.4 2.7 3.6 4.9 6.3 6.3l2.1-2.1c.3-.3.8-.4 1.2-.2 1 .3 2 .5 3.1.5.7 0 1.2.5 1.2 1.2V20c0 .7-.5 1.2-1.2 1.2C10.8 21.2 2.8 13.2 2.8 3.6 2.8 2.9 3.3 2.4 4 2.4h3.3c.7 0 1.2.5 1.2 1.2 0 1.1.2 2.1.5 3.1.1.4 0 .9-.2 1.2L6.6 10.8Z" fill="currentColor"/>
+                        </svg>
+                        +91 9781925605
+                    </a>
+
+                    <a
+                        href="https://www.facebook.com/share/1TmEeo4EkJ/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-5 py-3 font-bold text-black border border-black/10 hover:bg-gray-50 hover:scale-105 transition"
+                        aria-label="President Facebook profile"
+                    >
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v3H7v3h3v6h3v-6h3l1-3h-4v-3c0-.6.4-1 1-1Z" fill="currentColor"/>
+                        </svg>
+                        Facebook
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section id="about" class="py-24 bg-black text-white">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+
+            <div>
+
+                <h2 class="text-4xl font-bold">
+
+                    About Kabira Foundation
+
+                </h2>
+
+                <p class="mt-8 text-gray-300 leading-relaxed text-lg">
+
+                    Kabira Foundation is committed to serving society
+                    through compassion and action. Since 2019, we have
+                    focused on education, hunger relief, women empowerment,
+                    and community welfare.
+
+                    We believe that collective efforts can build a future
+                    where every individual has equal opportunities and
+                    lives with dignity.
+
+                </p>
+
+            </div>
+
+            <div class="bg-primary text-black rounded-3xl p-10">
+
+                <h3 class="text-3xl font-bold">
+                    Our Mission
+                </h3>
+
+                <p class="mt-6 text-lg">
+
+                    To empower vulnerable communities through
+                    education, humanitarian assistance, and
+                    sustainable development initiatives.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CTA -->
+<section id="contact" class="py-24 bg-primary">
+
+    <div class="max-w-4xl mx-auto px-6 text-center">
+
+        <h2 class="text-5xl font-bold text-black">
+
+            Be The Reason Someone Smiles Today
+
+        </h2>
+
+        <p class="mt-6 text-xl text-black">
+
+            Join hands with Kabira Foundation through volunteering,
+            partnerships, or donations to create a lasting impact.
+
+        </p>
+
+        <h3 class="mt-10 text-2xl font-bold text-black">
+            Connect With Us
+        </h3>
+
+        <p class="mt-2 text-black/80">
+            Follow Kabira Foundation on social media.
+        </p>
+
+        <div class="mt-6 grid gap-6 md:grid-cols-[1fr_320px] md:items-start">
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 md:grid-cols-1 gap-4">
+
+                <a
+                    href="https://www.facebook.com/share/17mMa8bCqo/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="w-full bg-black text-white px-6 py-4 rounded-xl font-bold hover:scale-105 transition inline-flex items-center justify-center gap-3"
+                    aria-label="Kabira Foundation Facebook"
+                >
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v3H7v3h3v6h3v-6h3l1-3h-4v-3c0-.6.4-1 1-1Z" fill="currentColor"/>
+                    </svg>
+                    Facebook
+                </a>
+
+                <a
+                    href="https://www.instagram.com/kabirafoundation_?igsh=MXRobnRxc3VzYzNsdQ=="
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="w-full bg-black text-white px-6 py-4 rounded-xl font-bold hover:scale-105 transition inline-flex items-center justify-center gap-3"
+                    aria-label="Kabira Foundation Instagram"
+                >
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Z" stroke="currentColor" stroke-width="2"/>
+                        <path d="M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10Z" stroke="currentColor" stroke-width="2"/>
+                        <path d="M17.5 6.5h.01" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                    </svg>
+                    Instagram
+                </a>
+
+                <a
+                    href="https://youtube.com/@kabirafoundationregd8644?si=ozbMZ6tJlATgfolZ"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="w-full bg-black text-white px-6 py-4 rounded-xl font-bold hover:scale-105 transition inline-flex items-center justify-center gap-3"
+                    aria-label="Kabira Foundation YouTube"
+                >
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M21.6 7.2a3 3 0 0 0-2.1-2.1C17.8 4.6 12 4.6 12 4.6s-5.8 0-7.5.5A3 3 0 0 0 2.4 7.2 31 31 0 0 0 2 12a31 31 0 0 0 .4 4.8 3 3 0 0 0 2.1 2.1c1.7.5 7.5.5 7.5.5s5.8 0 7.5-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 22 12a31 31 0 0 0-.4-4.8Z" stroke="currentColor" stroke-width="2"/>
+                        <path d="M10 15.5v-7l6 3.5-6 3.5Z" fill="currentColor"/>
+                    </svg>
+                    YouTube
+                </a>
+
+            </div>
+
+            <div class="rounded-3xl bg-white shadow-xl border border-black/10 p-6 text-left">
+                <h4 class="text-xl font-extrabold text-black">
+                    Scan to donate
+                </h4>
+
+                <p class="mt-2 text-sm text-gray-600">
+                    Use any UPI app to scan the QR code.
+                </p>
+
+                <div class="mt-4 rounded-2xl bg-gray-50 p-4">
+                    <img
+                        src="images\qr1.jpg"
+                        onerror="this.onerror=null;this.src='logo.jpeg';"
+                        alt="Kabira Foundation donation QR code"
+                        class="w-full h-auto rounded-2xl object-contain"
+                    >
+                </div>
+
+                <button
+                    data-open-donate="true"
+                    type="button"
+                    class="mt-4 w-full rounded-xl bg-black px-4 py-3 font-bold text-white hover:scale-105 transition"
+                >
+                    Open Large QR
+                </button>
+            </div>
+
+        </div>
+
+        <div class="mt-10 flex flex-wrap justify-center gap-4">
+
+            <button
+                id="donate-btn"
+                data-open-donate="true"
+                type="button"
+                class="bg-black text-white px-8 py-4 rounded-xl font-bold hover:scale-105 transition"
+                aria-haspopup="dialog"
+                aria-controls="donate-modal"
+            >
+
+                Donate Now
+
+            </button>
+
+            <a
+                href="#president"
+                class="bg-white text-black px-8 py-4 rounded-xl font-bold hover:scale-105 transition inline-flex items-center justify-center"
+            >
+
+                Become a Volunteer
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- DONATE MODAL -->
+<div
+    id="donate-modal"
+    class="fixed inset-0 z-[60] hidden items-center justify-center p-6 bg-black/70"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="donate-title"
+>
+    <div class="w-full max-w-md rounded-3xl bg-white shadow-2xl overflow-hidden">
+        <div class="flex items-start justify-between gap-4 p-6">
+            <div>
+                <h3 id="donate-title" class="text-2xl font-extrabold text-black">
+                    Scan to Donate
+                </h3>
+                <p class="mt-1 text-gray-600">
+                    Use any UPI app to scan the QR code.
+                </p>
+            </div>
+
+            <button
+                id="donate-close"
+                type="button"
+                class="shrink-0 rounded-xl border border-gray-200 px-3 py-2 font-bold text-black hover:bg-gray-50 transition"
+                aria-label="Close donate QR"
+            >
+                ✕
+            </button>
+        </div>
+
+        <div class="px-6 pb-6">
+            <div class="rounded-2xl bg-gray-50 p-4">
+                <img
+                    src="images/qr1.jpg"
+                    onerror="this.onerror=null;this.src='logo.jpeg';"
+                    alt="Kabira Foundation donation QR code"
+                    class="w-full h-auto rounded-2xl object-contain"
+                >
+            </div>
+
+            <p class="mt-4 text-sm text-gray-600">
+                If the QR image is not showing, add it as
+                <span class="font-semibold">images/donate-qr.jpeg</span>.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="bg-black text-gray-400 py-8">
+
+    <div class="max-w-7xl mx-auto px-6 text-center">
+
+        <h3 class="text-primary text-2xl font-bold">
+            Kabira Foundation
+        </h3>
+
+        <p class="mt-4">
+            © 2026 Kabira Foundation. All Rights Reserved.
+        </p>
+
+        <p class="mt-2">
+            Serving Humanity With Compassion Since 2019.
+        </p>
+
+    </div>
+
+</footer>
+
+<script>
+    (function(){
+        // Donate QR modal
+        const donateBtn = document.getElementById('donate-btn');
+        const donateModal = document.getElementById('donate-modal');
+        const donateClose = document.getElementById('donate-close');
+        const donateTriggers = Array.from(document.querySelectorAll('[data-open-donate="true"]'));
+        let lastDonateTrigger = null;
+
+        function openDonate(){
+            if (!donateModal) return;
+            lastDonateTrigger = (document.activeElement instanceof HTMLElement) ? document.activeElement : null;
+            donateModal.classList.remove('hidden');
+            donateModal.classList.add('flex');
+            document.body.classList.add('overflow-hidden');
+            if (donateClose) donateClose.focus();
+        }
+
+        function closeDonate(){
+            if (!donateModal) return;
+            donateModal.classList.add('hidden');
+            donateModal.classList.remove('flex');
+            document.body.classList.remove('overflow-hidden');
+            if (lastDonateTrigger) lastDonateTrigger.focus();
+            else if (donateBtn) donateBtn.focus();
+        }
+
+        donateTriggers.forEach(el => el.addEventListener('click', openDonate));
+        if (donateClose) donateClose.addEventListener('click', closeDonate);
+        if (donateModal) donateModal.addEventListener('click', (e) => {
+            if (e.target === donateModal) closeDonate();
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeDonate();
+        });
+
+        const counters = Array.from(document.querySelectorAll('.js-counter'));
+        const navLinks = Array.from(document.querySelectorAll('nav a[href^="#"]'));
+
+        const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const fmt = new Intl.NumberFormat();
+
+        // Counter animation (Our Impact)
+        if (counters.length > 0) {
+            function setFinal(el){
+                const target = Number(el.dataset.target || 0);
+                const suffix = (el.dataset.suffix || '').toString();
+                el.textContent = fmt.format(target) + suffix;
+            }
+
+            // Initialize to 0 (avoids jumping down when animation starts)
+            for (const el of counters) {
+                const suffix = (el.dataset.suffix || '').toString();
+                el.textContent = '0' + suffix;
+            }
+
+            function animate(el){
+                if (el.dataset.animated === 'true') return;
+                el.dataset.animated = 'true';
+
+                if (prefersReducedMotion) {
+                    setFinal(el);
+                    return;
+                }
+
+                const target = Number(el.dataset.target || 0);
+                const suffix = (el.dataset.suffix || '').toString();
+
+                const durationMs = 1200;
+                const start = performance.now();
+
+                function easeOutCubic(t){ return 1 - Math.pow(1 - t, 3); }
+
+                function step(now){
+                    const t = Math.min(1, (now - start) / durationMs);
+                    const eased = easeOutCubic(t);
+                    const value = Math.round(target * eased);
+                    el.textContent = fmt.format(value) + suffix;
+                    if (t < 1) requestAnimationFrame(step);
+                }
+
+                requestAnimationFrame(step);
+            }
+
+            if ('IntersectionObserver' in window) {
+                const io = new IntersectionObserver((entries) => {
+                    for (const entry of entries) {
+                        if (!entry.isIntersecting) continue;
+                        animate(entry.target);
+                        io.unobserve(entry.target);
+                    }
+                }, { threshold: 0.35 });
+
+                counters.forEach(el => io.observe(el));
+            } else {
+                counters.forEach(animate);
+            }
+        }
+
+        // Scroll-spy (highlight nav link for current section)
+        if (('IntersectionObserver' in window) && navLinks.length > 0) {
+            const linkById = new Map();
+            for (const a of navLinks) {
+                const id = (a.getAttribute('href') || '').slice(1);
+                if (id) linkById.set(id, a);
+            }
+
+            const sections = Array.from(document.querySelectorAll('section[id]'));
+            if (sections.length > 0) {
+                function setActive(id){
+                    for (const a of navLinks) a.classList.remove('text-primary');
+                    const active = linkById.get(id);
+                    if (active) active.classList.add('text-primary');
+                }
+
+                const spy = new IntersectionObserver((entries) => {
+                    // pick the most visible intersecting section
+                    const visible = entries
+                        .filter(e => e.isIntersecting)
+                        .sort((a, b) => (b.intersectionRatio - a.intersectionRatio))[0];
+                    if (visible && visible.target && visible.target.id) setActive(visible.target.id);
+                }, { threshold: [0.35, 0.55, 0.75] });
+
+                sections.forEach(s => spy.observe(s));
+            }
+        }
+    })();
+</script>
+
+</body>
+</html>
